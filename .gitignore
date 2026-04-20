@@ -1,0 +1,10 @@
+llmtrace
+/llmtrace
+traces.db
+traces.db-wal
+traces.db-shm
+*.db
+*.db-wal
+*.db-shm
+
+.DS_Store
